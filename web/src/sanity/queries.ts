@@ -8,3 +8,13 @@ export const SITE_SETTINGS_QUERY = defineQuery(`
     primaryCtaUrl
   }
 `)
+
+export const POSTS_QUERY = defineQuery(`
+  *[_type == "post"] | order(_createdAt desc){
+    _id,
+    title,
+    description,
+    slug,
+    image
+  }
+`)

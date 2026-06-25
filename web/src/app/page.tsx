@@ -45,6 +45,12 @@ export default async function Home() {
               >
                 {primaryCtaLabel}
               </Link>
+              <Link
+                href="/posts"
+                className="inline-flex h-11 items-center justify-center border border-zinc-200 bg-white px-4 text-zinc-700 transition-colors hover:border-zinc-300 hover:text-zinc-950"
+              >
+                View posts
+              </Link>
               <span className="inline-flex h-11 items-center border border-zinc-200 px-4 text-zinc-600">
                 Dataset: {dataset}
               </span>
