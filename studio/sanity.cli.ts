@@ -13,6 +13,7 @@ export default defineCliConfig({
     overloadClientMethods: true,
   },
   deployment: {
+    appId: 'df0gq8qwypq6a5o8eco6w0ji',
     /**
      * Enable auto-updates for studios.
      * Learn more at https://www.sanity.io/docs/studio/latest-version-of-sanity#k47faf43faf56
